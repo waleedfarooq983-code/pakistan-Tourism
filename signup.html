@@ -97,28 +97,8 @@
         border-color: var(--green-500);
         background: #f3fbf6;
     }
-    .field-wrap .field-icon {
-        position: absolute;
-        right: 16px;
-        bottom: 14px;
-        color: var(--ink-300);
-        pointer-events: none;
-    }
     .field-wrap input.valid ~ .field-icon { color: var(--green-500); }
     .field-wrap input.invalid ~ .field-icon { color: #e0435c; }
-    .toggle-pass {
-        position: absolute;
-        right: 14px;
-        bottom: 12px;
-        background: none;
-        border: none;
-        color: var(--ink-300);
-        cursor: pointer;
-        font-size: 1rem;
-        padding: 4px;
-        pointer-events: auto;
-    }
-    .toggle-pass:hover { color: var(--green-700); }
 
     .field-error {
         color: #c0392b;
@@ -299,31 +279,39 @@
             <form id="signupForm" onsubmit="return submitSignup(event)" novalidate>
                 <div class="field-wrap">
                     <label>Full Name <span class="req">*</span></label>
-                    <input type="text" id="suName" placeholder="e.g. Ahmed Khan" autocomplete="name" maxlength="15" required>
-                    <i class="fas fa-user field-icon"></i>
+                    <div class="input-icon-wrap">
+                        <input type="text" id="suName" placeholder="e.g. Ahmed Khan" autocomplete="name" maxlength="15" required>
+                        <i class="fas fa-user field-icon"></i>
+                    </div>
                     <span class="field-error" id="suNameErr"></span>
                 </div>
 
                 <div class="field-wrap">
                     <label>Email Address <span class="req">*</span></label>
-                    <input type="email" id="suEmail" placeholder="you@example.com" autocomplete="email" maxlength="100" required>
-                    <i class="fas fa-envelope field-icon"></i>
+                    <div class="input-icon-wrap">
+                        <input type="email" id="suEmail" placeholder="you@example.com" autocomplete="email" maxlength="100" required>
+                        <i class="fas fa-envelope field-icon"></i>
+                    </div>
                     <span class="field-error" id="suEmailErr"></span>
                 </div>
 
                 <div class="field-wrap">
                     <label>Phone Number <span class="req">*</span></label>
-                    <input type="tel" id="suPhone" placeholder="03001234567" inputmode="numeric" maxlength="11" autocomplete="tel" required>
-                    <i class="fas fa-phone field-icon"></i>
+                    <div class="input-icon-wrap">
+                        <input type="tel" id="suPhone" placeholder="03001234567" inputmode="numeric" maxlength="11" autocomplete="tel" required>
+                        <i class="fas fa-phone field-icon"></i>
+                    </div>
                     <span class="field-error" id="suPhoneErr"></span>
                 </div>
 
                 <div class="field-wrap">
                     <label>Password <span class="req">*</span></label>
-                    <input type="password" id="suPass" placeholder="Create a strong password" autocomplete="new-password" maxlength="64" required>
-                    <button type="button" class="toggle-pass" onclick="togglePass('suPass', this)">
-                        <i class="far fa-eye"></i>
-                    </button>
+                    <div class="input-icon-wrap">
+                        <input type="password" id="suPass" placeholder="Create a strong password" autocomplete="new-password" maxlength="64" required>
+                        <button type="button" class="toggle-pass" onclick="togglePass('suPass', this)">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
                     <span class="field-error" id="suPassErr"></span>
                     <div class="pass-strength">
                         <div class="pass-strength-bar" id="strengthBar1"></div>
@@ -342,10 +330,12 @@
 
                 <div class="field-wrap">
                     <label>Confirm Password <span class="req">*</span></label>
-                    <input type="password" id="suPass2" placeholder="Re-enter password" autocomplete="new-password" maxlength="64" required>
-                    <button type="button" class="toggle-pass" onclick="togglePass('suPass2', this)">
-                        <i class="far fa-eye"></i>
-                    </button>
+                    <div class="input-icon-wrap">
+                        <input type="password" id="suPass2" placeholder="Re-enter password" autocomplete="new-password" maxlength="64" required>
+                        <button type="button" class="toggle-pass" onclick="togglePass('suPass2', this)">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
                     <span class="field-error" id="suPass2Err"></span>
                 </div>
 

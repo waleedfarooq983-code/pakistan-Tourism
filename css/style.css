@@ -699,6 +699,54 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.2; color: var(--ink-900); }
 }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 
+/* ---------- AUTH INPUT ICON ALIGNMENT (Global) ---------- */
+.input-icon-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.field-wrap .input-icon-wrap input {
+    width: 100%;
+    padding: 13px 46px 13px 16px;
+}
+.field-wrap .input-icon-wrap.has-left-icon input {
+    padding: 13px 16px 13px 44px;
+}
+.input-icon-wrap .field-icon,
+.input-icon-wrap .toggle-pass {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    bottom: auto;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    margin: 0;
+    color: var(--ink-300);
+}
+.input-icon-wrap .field-icon {
+    pointer-events: none;
+}
+.input-icon-wrap.has-left-icon .field-icon {
+    left: 16px;
+    right: auto;
+}
+.input-icon-wrap .toggle-pass {
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 6px;
+    pointer-events: auto;
+}
+.input-icon-wrap .toggle-pass:hover {
+    color: var(--green-700);
+}
+
 .modal-switch {
     text-align: center;
     font-size: .9rem;
